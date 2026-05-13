@@ -3,7 +3,7 @@
 set -e
 
 echo "-------------------------------------------------"
-echo " GammaOS Next Full v1.0.0 - Retroid Pocket 4 Classic"
+echo " GammaOS Next Full v1.0.0 - Retroid Pocket Classic Installation Script"
 echo "-------------------------------------------------"
 echo
 
